@@ -101,6 +101,8 @@ import '../styles/global.css';
         <img src="/images/Logo_ACHS.png" alt="ACHS" class="cliente-logo" />
         <img src="/images/logo-fittribe-v2.png" alt="Fittribe Training Lab" class="cliente-logo cliente-logo--alto" />
         <img src="/images/logo-mastercard-v2.png" alt="Mastercard" class="cliente-logo cliente-logo--mc" />
+        <img src="/images/LOGO-HUMIND.png" alt="Humind" class="cliente-logo" />
+        <img src="/images/logo-johnnyrockets-v2.png" alt="Johnny Rockets" class="cliente-logo cliente-logo--jr" />
       </div>
   </section>
 
@@ -411,11 +413,7 @@ import '../styles/global.css';
 }
 .cliente-logo--alto { max-height: 72px; max-width: 90px; }
 .cliente-logo--mc { max-height: 60px; max-width: 90px; }
-/* 14 logos: cuadrícula de 8 columnas; los 2 últimos quedan centrados en su fila */
-.clientes-grid { grid-template-columns: repeat(8, 1fr); }
-.clientes-grid > * { grid-column: span 2; }
-.clientes-grid > :nth-last-child(2) { grid-column: 3 / span 2; }
-.clientes-grid > :last-child { grid-column: 5 / span 2; }
+.cliente-logo--jr { max-height: 64px; max-width: 90px; }
 
 /* ---- CONTACTO ---- */
 .contacto-section {
@@ -567,10 +565,9 @@ import '../styles/global.css';
     grid-template-columns: 1fr 1fr;
   }
   .clientes-grid {
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px 30px;
   }
-  .clientes-grid > :nth-last-child(2) { grid-column: 2 / span 2; }
-  .clientes-grid > :last-child { grid-column: 4 / span 2; }
   .contacto-grid {
     gap: 48px;
   }
@@ -630,11 +627,9 @@ import '../styles/global.css';
     font-size: 1.6rem;
   }
   .clientes-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 32px;
   }
-  .clientes-grid > :nth-last-child(2),
-  .clientes-grid > :last-child { grid-column: span 2; }
 
   /* Contacto */
   .contacto-section {
