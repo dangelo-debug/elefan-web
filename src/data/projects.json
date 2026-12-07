@@ -223,6 +223,19 @@
     "heroImage": "/images/projects/Nueva-principal-SC_.jpg"
   },
   {
+    "title": "Adelanto de Proyecto – Insert para Cápsulas",
+    "slug": "adelanto-de-proyecto-insert-para-capsulas",
+    "categories": [
+      "Capacitación",
+      "Producción"
+    ],
+    "video": "https://vimeo.com/292809467",
+    "image": "/images/projects/Principal-Insert.jpg",
+    "description": "Estamos trabajando un proyecto que nos tiene muy motivados y que es secreto por ahora. Les podemos adelantar que son una serie de insert que serán muy útiles y de complemento para unas cápsulas que hemos estado trabajando, donde exploramos diversas y entretenidas técnicas, he acá un resumen de algunas.",
+    "gallery": [],
+    "heroImage": "/images/projects/Principal-Insert.jpg"
+  },
+  {
     "title": "The Modern Frontier, Levi’s chile – Museo Ferroviario",
     "slug": "the-modern-frontier-levis-chile-museo-ferroviario",
     "categories": [
@@ -247,19 +260,6 @@
       "/images/projects/ambient-f-627x330.jpg"
     ],
     "heroImage": "/images/projects/Captura-de-pantalla-2014-12-18-a-las-18.55.31.png"
-  },
-  {
-    "title": "Adelanto de Proyecto – Insert para Cápsulas",
-    "slug": "adelanto-de-proyecto-insert-para-capsulas",
-    "categories": [
-      "Capacitación",
-      "Producción"
-    ],
-    "video": "https://vimeo.com/292809467",
-    "image": "/images/projects/Principal-Insert.jpg",
-    "description": "Estamos trabajando un proyecto que nos tiene muy motivados y que es secreto por ahora. Les podemos adelantar que son una serie de insert que serán muy útiles y de complemento para unas cápsulas que hemos estado trabajando, donde exploramos diversas y entretenidas técnicas, he acá un resumen de algunas.",
-    "gallery": [],
-    "heroImage": "/images/projects/Principal-Insert.jpg"
   },
   {
     "title": "Recicla tus Jeans - Campaña Levis y Caritas",
@@ -290,6 +290,20 @@
     ]
   },
   {
+    "title": "Proyecto Achs– Cápsulas Acuerdos",
+    "slug": "proyecto-achs-capsulas-acuerdos",
+    "categories": [
+      "Capacitación",
+      "Comunicación Interna",
+      "Producción"
+    ],
+    "video": "https://vimeo.com/292642823",
+    "image": "/images/projects/Imagen-principal.jpg",
+    "description": "Realización de video para iniciativa interna que invita a lograr y generar buenos acuerdos en tu trabajo de equipo del día a día. Inventamos un personaje tipo Youtuber quien compartía contenidos relevantes e invitaba a las personas a ser parte de la campaña.",
+    "gallery": [],
+    "heroImage": "/images/projects/Imagen-principal.jpg"
+  },
+  {
     "title": "Proyecto Te Quiero Ver / Espacio Ve & VTR",
     "slug": "proyecto-te-quiero-ver-espacio-ve-vtr-2",
     "categories": [
@@ -307,19 +321,6 @@
       "/images/projects/la-foto2.jpg"
     ],
     "heroImage": "/images/projects/Captura-de-pantalla-2014-12-19-a-las-15.32.02.png"
-  },
-  {
-    "title": "Sensibilizando sobre la salud mental: ¿Estás Bien?",
-    "slug": "sensibilizando-sobre-la-salud-mental-estas-bien",
-    "categories": [
-      "Comunicación Interna",
-      "Comunicación Masiva"
-    ],
-    "video": "https://youtube.com/shorts/yJO5f_g0Ztc",
-    "image": "/images/projects/Enaex-home-Salud-mental.png",
-    "description": "Nos tocó aborda uno de los desafíos más importantes y sensibles de nuestra época: la concienciación sobre la salud mental. Para un cliente visionario, creamos este video entorno a la campaña '¿Estás Bien?', una iniciativa que va más allá del simple mensaje de concienciación. Nuestro enfoque era sensibilizar a la audiencia sobre la importancia de la conexión humana y la empatía, y lo logramos a través de un contenido que animaba a las personas a hacer una pregunta simple pero poderosa: '¿Estás bien?'. Este video no solo generó conversaciones cruciales sobre la salud mental dentro de la empresa, sino que también se convirtió en un catalizador para el cambio en la comunidad más amplia. La respuesta fue positiva, con un impacto que trascendió el mensaje, fomentando una cultura de cuidado y empatía\n\nSi deseas explorar cómo podemos ayudar a tu organización a abordar temas esenciales con sensibilidad y efectividad, contáctanos para saber más.",
-    "gallery": [],
-    "heroImage": "/images/projects/Enaex-home-Salud-mental.png"
   },
   {
     "title": "Evento Aguas Andinas - Lanzamiento Escuela de Liderazgo",
@@ -353,18 +354,23 @@
     "heroImage": "/images/projects/Softserve-web.png"
   },
   {
-    "title": "Proyecto Achs– Cápsulas Acuerdos",
-    "slug": "proyecto-achs-capsulas-acuerdos",
+    "title": "Deco Levis - Desfile Primavera Verano",
+    "slug": "deco-levis-desfile-primavera-verano",
     "categories": [
       "Capacitación",
-      "Comunicación Interna",
-      "Producción"
+      "Comunicación Masiva"
     ],
-    "video": "https://vimeo.com/292642823",
-    "image": "/images/projects/Imagen-principal.jpg",
-    "description": "Realización de video para iniciativa interna que invita a lograr y generar buenos acuerdos en tu trabajo de equipo del día a día. Inventamos un personaje tipo Youtuber quien compartía contenidos relevantes e invitaba a las personas a ser parte de la campaña.",
-    "gallery": [],
-    "heroImage": "/images/projects/Imagen-principal.jpg"
+    "video": "",
+    "image": "/images/projects/Portada-4B-1.png",
+    "description": "Quisimos darle una lugar especial a un ítem del Evento Levis pasado, nos queremos detener para destacar el trabajo que hicimos junto a Azhar Flores para el desfile del lanzamiento Primavera- Verano, instalaciones con aires selváticos y primaverales que sin duda aportaron a la experiencia total del evento.",
+    "gallery": [
+      "/images/projects/L5.jpg",
+      "/images/projects/L4.jpg",
+      "/images/projects/L3.jpg",
+      "/images/projects/L2.jpg",
+      "/images/projects/L1.jpg"
+    ],
+    "heroImage": "/images/projects/Portada-4B-1.png"
   },
   {
     "title": "501 DAY - Levis",
@@ -394,23 +400,30 @@
     "heroImage": "/images/projects/levis-2.jpg"
   },
   {
-    "title": "Deco Levis - Desfile Primavera Verano",
-    "slug": "deco-levis-desfile-primavera-verano",
+    "title": "Inauguración Johnny Rockets Mall Plaza Vespucio",
+    "slug": "inauguracion-johnny-rockets-mall-plaza-vespucio",
     "categories": [
-      "Capacitación",
-      "Comunicación Masiva"
+      "Comunicación Masiva",
+      "Producción"
     ],
-    "video": "",
-    "image": "/images/projects/Portada-4B-1.png",
-    "description": "Quisimos darle una lugar especial a un ítem del Evento Levis pasado, nos queremos detener para destacar el trabajo que hicimos junto a Azhar Flores para el desfile del lanzamiento Primavera- Verano, instalaciones con aires selváticos y primaverales que sin duda aportaron a la experiencia total del evento.",
+    "video": "https://youtu.be/RUbjEjtuiQw",
+    "image": "/images/projects/DSC_0354.jpg",
+    "description": "Durante un fin de semana hicimos diversas acciones para celebrar la inauguración del nuevo local de la cadena Johnny Rockets ubicado en el Mall Plaza Vespucio; show de baile, fotos de época y la gran presentación del doble de Elvis. Jornadas llenas de alegría que durante el verano seguiremos repitiendo en distintos locales de la cadena.",
     "gallery": [
-      "/images/projects/L5.jpg",
-      "/images/projects/L4.jpg",
-      "/images/projects/L3.jpg",
-      "/images/projects/L2.jpg",
-      "/images/projects/L1.jpg"
+      "/images/projects/DSC_0213.jpg",
+      "/images/projects/DSC_0091.jpg",
+      "/images/projects/DSC_0140.jpg",
+      "/images/projects/DSC_0018.jpg",
+      "/images/projects/DSC_0118.jpg",
+      "/images/projects/DSC_0127.jpg",
+      "/images/projects/DSC_0132.jpg",
+      "/images/projects/DSC_0134.jpg",
+      "/images/projects/DSC_0357.jpg",
+      "/images/projects/DSC_0378.jpg",
+      "/images/projects/DSC_0389.jpg",
+      "/images/projects/DSC_0760.jpg"
     ],
-    "heroImage": "/images/projects/Portada-4B-1.png"
+    "heroImage": "/images/projects/DSC_0118.jpg"
   },
   {
     "title": "Copec - Nuestros primeros pasos: un regalo para el viaje más importante.",
@@ -499,30 +512,17 @@
     "heroImage": "/images/projects/Nueva-Principal-Achs-Mix_.jpg"
   },
   {
-    "title": "Inauguración Johnny Rockets Mall Plaza Vespucio",
-    "slug": "inauguracion-johnny-rockets-mall-plaza-vespucio",
+    "title": "Sensibilizando sobre la salud mental: ¿Estás Bien?",
+    "slug": "sensibilizando-sobre-la-salud-mental-estas-bien",
     "categories": [
-      "Comunicación Masiva",
-      "Producción"
+      "Comunicación Interna",
+      "Comunicación Masiva"
     ],
-    "video": "https://youtu.be/RUbjEjtuiQw",
-    "image": "/images/projects/DSC_0354.jpg",
-    "description": "Durante un fin de semana hicimos diversas acciones para celebrar la inauguración del nuevo local de la cadena Johnny Rockets ubicado en el Mall Plaza Vespucio; show de baile, fotos de época y la gran presentación del doble de Elvis. Jornadas llenas de alegría que durante el verano seguiremos repitiendo en distintos locales de la cadena.",
-    "gallery": [
-      "/images/projects/DSC_0213.jpg",
-      "/images/projects/DSC_0091.jpg",
-      "/images/projects/DSC_0140.jpg",
-      "/images/projects/DSC_0018.jpg",
-      "/images/projects/DSC_0118.jpg",
-      "/images/projects/DSC_0127.jpg",
-      "/images/projects/DSC_0132.jpg",
-      "/images/projects/DSC_0134.jpg",
-      "/images/projects/DSC_0357.jpg",
-      "/images/projects/DSC_0378.jpg",
-      "/images/projects/DSC_0389.jpg",
-      "/images/projects/DSC_0760.jpg"
-    ],
-    "heroImage": "/images/projects/DSC_0118.jpg"
+    "video": "https://youtube.com/shorts/yJO5f_g0Ztc",
+    "image": "/images/projects/Enaex-home-Salud-mental.png",
+    "description": "Nos tocó aborda uno de los desafíos más importantes y sensibles de nuestra época: la concienciación sobre la salud mental. Para un cliente visionario, creamos este video entorno a la campaña '¿Estás Bien?', una iniciativa que va más allá del simple mensaje de concienciación. Nuestro enfoque era sensibilizar a la audiencia sobre la importancia de la conexión humana y la empatía, y lo logramos a través de un contenido que animaba a las personas a hacer una pregunta simple pero poderosa: '¿Estás bien?'. Este video no solo generó conversaciones cruciales sobre la salud mental dentro de la empresa, sino que también se convirtió en un catalizador para el cambio en la comunidad más amplia. La respuesta fue positiva, con un impacto que trascendió el mensaje, fomentando una cultura de cuidado y empatía\n\nSi deseas explorar cómo podemos ayudar a tu organización a abordar temas esenciales con sensibilidad y efectividad, contáctanos para saber más.",
+    "gallery": [],
+    "heroImage": "/images/projects/Enaex-home-Salud-mental.png"
   },
   {
     "title": "Proyecto Levis Fest / Evento Levis Chile",
