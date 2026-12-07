@@ -87,19 +87,21 @@ import '../styles/global.css';
     <h2 class="clientes-section__title">Nuestros Clientes</h2>
     <p class="clientes-section__subtitle">Han confiado en nosotros</p>
     <div class="clientes-grid">
-      <img src="/images/logo-enaex.png" alt="Enaex" class="cliente-logo" />
-      <img src="/images/cencosud.png" alt="Cencosud" class="cliente-logo" />
-      <img src="/images/logo-softserve_V03.png" alt="SoftServe" class="cliente-logo" />
-      <img src="/images/LOGO-HUMIND.png" alt="Humind" class="cliente-logo" />
-      <img src="/images/LogoCOPEC-9_v03.png" alt="Copec" class="cliente-logo" />
-      <img src="/images/levis.png" alt="Levis" class="cliente-logo" />
-      <img src="/images/BAnco-Falabella-Logo.png" alt="Banco Falabella" class="cliente-logo" />
-      <img src="/images/cencosudscotiabank-1.png" alt="Cencosud Scotiabank" class="cliente-logo" />
-      <img src="/images/jumbo.png" alt="Jumbo" class="cliente-logo" />
-      <img src="/images/Inacap-Logo_v03.png" alt="INACAP" class="cliente-logo" />
-      <img src="/images/latam-2.png" alt="LATAM" class="cliente-logo" />
-      <img src="/images/Logo_ACHS.png" alt="ACHS" class="cliente-logo" />
-    </div>
+        <img src="/images/logo-enaex-v2.png" alt="Enaex" class="cliente-logo" />
+        <img src="/images/cencosud.png" alt="Cencosud" class="cliente-logo" />
+        <img src="/images/logo-softserve-v2.png" alt="SoftServe" class="cliente-logo" />
+        <img src="/images/logo-hexagon-v2.png" alt="Hexagon" class="cliente-logo" />
+        <img src="/images/LogoCOPEC-9_v03.png" alt="Copec" class="cliente-logo" />
+        <img src="/images/levis.png" alt="Levis" class="cliente-logo" />
+        <img src="/images/BAnco-Falabella-Logo.png" alt="Banco Falabella" class="cliente-logo" />
+        <img src="/images/cencosudscotiabank-1.png" alt="Cencosud Scotiabank" class="cliente-logo" />
+        <img src="/images/jumbo.png" alt="Jumbo" class="cliente-logo" />
+        <img src="/images/logo-inacap-v2.png" alt="INACAP" class="cliente-logo" />
+        <img src="/images/latam-2.png" alt="LATAM" class="cliente-logo" />
+        <img src="/images/Logo_ACHS.png" alt="ACHS" class="cliente-logo" />
+        <img src="/images/logo-fittribe-v2.png" alt="Fittribe Training Lab" class="cliente-logo cliente-logo--alto" />
+        <img src="/images/logo-mastercard-v2.png" alt="Mastercard" class="cliente-logo cliente-logo--mc" />
+      </div>
   </section>
 
   <!-- CONTACTO -->
@@ -407,6 +409,13 @@ import '../styles/global.css';
   filter: grayscale(100%) brightness(0.7);
   object-fit: contain;
 }
+.cliente-logo--alto { max-height: 72px; max-width: 90px; }
+.cliente-logo--mc { max-height: 60px; max-width: 90px; }
+/* 14 logos: cuadrícula de 8 columnas; los 2 últimos quedan centrados en su fila */
+.clientes-grid { grid-template-columns: repeat(8, 1fr); }
+.clientes-grid > * { grid-column: span 2; }
+.clientes-grid > :nth-last-child(2) { grid-column: 3 / span 2; }
+.clientes-grid > :last-child { grid-column: 5 / span 2; }
 
 /* ---- CONTACTO ---- */
 .contacto-section {
@@ -558,8 +567,10 @@ import '../styles/global.css';
     grid-template-columns: 1fr 1fr;
   }
   .clientes-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(6, 1fr);
   }
+  .clientes-grid > :nth-last-child(2) { grid-column: 2 / span 2; }
+  .clientes-grid > :last-child { grid-column: 4 / span 2; }
   .contacto-grid {
     gap: 48px;
   }
@@ -619,9 +630,11 @@ import '../styles/global.css';
     font-size: 1.6rem;
   }
   .clientes-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 32px;
   }
+  .clientes-grid > :nth-last-child(2),
+  .clientes-grid > :last-child { grid-column: span 2; }
 
   /* Contacto */
   .contacto-section {
