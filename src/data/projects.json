@@ -1,5 +1,76 @@
 [
   {
+    "title": "Manual de Alfabetización Emocional",
+    "slug": "manual-de-alfabetizacion-emocional",
+    "categories": [
+      "Capacitación",
+      "Comunicación Interna"
+    ],
+    "video": "",
+    "image": "/images/projects/Captura-de-pantalla-2015-06-28-a-las-0.53.56.png",
+    "description": "En conjunto con la consultora Espacio Ve, creamos este manual de emociones que continua con la cruzada de que las personas se den permiso para ser humanos y sean conscientes de sus emociones y las de los demás en el día a día. Para eso inventamos estos entretenidos personajes quienes en su esencia de robots van a ir llenándose de emociones a medida que vas leyendo el libro.",
+    "gallery": [
+      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.09.06.png",
+      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.09.58.png",
+      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.09.36.png",
+      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.09.17.png",
+      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.08.39.png",
+      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.08.18.png",
+      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.08.54.png",
+      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-0.52.58.png",
+      "/images/projects/DSC_8047.jpg",
+      "/images/projects/DSC_8052.jpg",
+      "/images/projects/DSC_8043.jpg"
+    ],
+    "heroImage": "/images/projects/Captura-de-pantalla-2015-06-28-a-las-0.53.56.png"
+  },
+  {
+    "title": "Curso Apolo - Mundo Gráfico",
+    "slug": "adelanto-de-proyecto-insert-para-capsulas-2",
+    "categories": [
+      "Capacitación",
+      "Producción"
+    ],
+    "video": "https://youtube.com/watch?v=LmcfJrBX7cQ",
+    "image": "/images/projects/Portada-apolo-tres.png",
+    "description": "Este proyecto lo realizamos para un área de capacitación, donde creamos un mundo gráfico para una serie animada que era una herramienta determinante de formación dentro de una empresa. Las personas interactúan de forma lúdica con los contenidos, en un entorno colorido, dinámico y con sentido educativo.",
+    "gallery": [],
+    "heroImage": "/images/projects/Portada-apolo-tres.png"
+  },
+  {
+    "title": "JIJI - Próximamente",
+    "slug": "serie-animada-valorescompania-2",
+    "categories": [
+      "Capacitación",
+      "Comunicación Interna",
+      "Producción"
+    ],
+    "video": "",
+    "image": "/images/projects/Portada.png",
+    "description": "Les queremos contar que estamos trabajando en un nuevo proyecto donde una empresa se atrevió a darle vida a estos personajes para poder canalizar la comunicación de un proyecto determinante en la estrategia y objetivos de la compañía. Generando una narrativa amistosa, cálida y con sentido del humor, creamos estos 2 simpáticos personajes que representan la realidad organizacional de la empresa y con diversas acciones van ejemplificando el mensaje a entregar. No podemos contar más porque estamos en proceso, pero muy pronto novedades.",
+    "gallery": [
+      "/images/projects/JIJI-cinco.png",
+      "/images/projects/JIJI-dos.png",
+      "/images/projects/JIJI-cuatro.png",
+      "/images/projects/JIJI-tres.png",
+      "/images/projects/Jiji-uno.png"
+    ],
+    "heroImage": "/images/projects/Portada.png"
+  },
+  {
+    "title": "Hexágono Mágico",
+    "slug": "proyecto-humind-marca-2",
+    "categories": [
+      "Capacitación",
+      "Comunicación Masiva"
+    ],
+    "video": "https://vimeo.com/505742212",
+    "image": "/images/projects/Portada-hexagono.png",
+    "description": "Hicimos este Hexágono para presentar el propósito de una empresa y reflejar sus diversas áreas de negocios. Hubo mucho oficio en la creación y armado, fue una gran experiencia donde todo está hecho a mano con ingenio y reinterpretación. Dejamos un resumen de lo que fue su producción.",
+    "gallery": [],
+    "heroImage": "/images/projects/Portada-hexagono.png"
+  },
+  {
     "title": "Fiesta Red de Jardines Vitamina",
     "slug": "fiesta-red-de-jardines-vitamina",
     "categories": [
@@ -117,31 +188,6 @@
     "heroImage": "/images/projects/DSC_0118.jpg"
   },
   {
-    "title": "Manual de Alfabetización Emocional",
-    "slug": "manual-de-alfabetizacion-emocional",
-    "categories": [
-      "Capacitación",
-      "Comunicación Interna"
-    ],
-    "video": "",
-    "image": "/images/projects/Captura-de-pantalla-2015-06-28-a-las-0.53.56.png",
-    "description": "En conjunto con la consultora Espacio Ve, creamos este manual de emociones que continua con la cruzada de que las personas se den permiso para ser humanos y sean conscientes de sus emociones y las de los demás en el día a día. Para eso inventamos estos entretenidos personajes quienes en su esencia de robots van a ir llenándose de emociones a medida que vas leyendo el libro.",
-    "gallery": [
-      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.09.06.png",
-      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.09.58.png",
-      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.09.36.png",
-      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.09.17.png",
-      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.08.39.png",
-      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.08.18.png",
-      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-1.08.54.png",
-      "/images/projects/Captura-de-pantalla-2015-06-28-a-las-0.52.58.png",
-      "/images/projects/DSC_8047.jpg",
-      "/images/projects/DSC_8052.jpg",
-      "/images/projects/DSC_8043.jpg"
-    ],
-    "heroImage": "/images/projects/Captura-de-pantalla-2015-06-28-a-las-0.53.56.png"
-  },
-  {
     "title": "Nueva imagen consultora EspacioVe",
     "slug": "nueva-imagen-consultora-espaciove",
     "categories": [
@@ -184,32 +230,6 @@
       "/images/projects/libro-9.jpg"
     ],
     "heroImage": "/images/projects/Portada-caso.png"
-  },
-  {
-    "title": "Eventos Levi`s - Festival Season #LiveInLevis",
-    "slug": "eventos-levis-festival-season-liveinlevis",
-    "categories": [
-      "Comunicación Masiva",
-      "Producción"
-    ],
-    "video": "https://vimeo.com/211724692",
-    "image": "/images/projects/Lev-26.png",
-    "description": "En dos jornadas intensas llenas de música, moda, diseño y ambiente festivalero creamos el Festival Season versión Chile para Levi`s. Donde buscamos entregar una experiencia que ayudara a los fans de la marca a encontrar su look ideal para el festival que venía y enfatizar cómo Levi`s a lo largo de la historia a vestido estos grandes eventos.\n\nEn el primer día pudimos vivir una experiencia donde habían diversas actividades que potenciaban la conceptualización de la idea: había estación de customización de ropa donde la gente pudo participar en un ambiente de taller y mucha creatividad creando su propio look.  También había espacio para Tattoo al instante y la sensación de la noche una muy cool barbería.\n\nEn paralelo a todo esto, dos artistas creando una obra en vivo, donde de fondo sonaba la música de Sin Orbita,  Fernando Milagros y DJ Caso. Pero todo terminó al segundo día previo al festival con un brunch en la Galería Cima en plena Plaza Italia y con una vista impresionante del centro de la ciudad. Una bella forma de cerrar esta increíble experiencia.",
-    "gallery": [
-      "/images/projects/Lev-18.png",
-      "/images/projects/Lev-19.png",
-      "/images/projects/LEv-20.png",
-      "/images/projects/Lev-21.png",
-      "/images/projects/Lev-22.png",
-      "/images/projects/Lev-23.png",
-      "/images/projects/Lev-24.png",
-      "/images/projects/Lev-25.png",
-      "/images/projects/Lev-27.png",
-      "/images/projects/Lev-28.png",
-      "/images/projects/Lev-29.png",
-      "/images/projects/Lev-30.png"
-    ],
-    "heroImage": "/images/projects/Lev-26.png"
   },
   {
     "title": "Desfile Primavera Verano - Levis",
@@ -373,66 +393,6 @@
     "heroImage": "/images/projects/Mundo-Humind-principal-.jpg"
   },
   {
-    "title": "Proyecto Humind – Cápsulas Servicio al Cliente",
-    "slug": "proyecto-humind-capsulas-servicio-al-cliente",
-    "categories": [
-      "Capacitación",
-      "Comunicación Interna",
-      "Producción"
-    ],
-    "video": "https://vimeo.com/292642743",
-    "image": "/images/projects/Nueva-principal-SC_.jpg",
-    "description": "Este es otro proyecto con nuestros amigos de Humind, esta vez nos invitaron a realizar con nuestra mirada creativa, cápsulas de video para su curso de capacitación sobre el Servicio al Cliente. Donde el experto en el tema Fernando Ansúrez explica de manera lúdica y con ayuda de nuestros actores, los conceptos básicos para ser fuerte en el Servicio al Cliente.",
-    "gallery": [
-      "/images/projects/02bbd383-94dc-4b4d-b0f6-939c80a4e500.jpg",
-      "/images/projects/5cd293d5-7e17-4ef5-9bad-4afd7b22289f.jpg",
-      "/images/projects/6c80278c-bb80-4aaa-9710-76501650fe83.jpg",
-      "/images/projects/7b747990-09bb-4778-beeb-e18cd8c47713.jpg",
-      "/images/projects/19a4fa0c-f0ce-4c82-80a0-8882504c8182.jpg",
-      "/images/projects/5574aa85-6525-4827-91c9-a71f40a2406c.jpg",
-      "/images/projects/93399da8-63d2-4b45-b16d-74367674ba5d.jpg",
-      "/images/projects/a0789ee1-ac76-4ec9-b063-b883aa0e1c62.jpg",
-      "/images/projects/bfb03a7a-6b08-454d-9ca9-a01b26696ed7.jpg",
-      "/images/projects/e4c8f9a8-83d2-44c0-9a7e-23337dfbd0bf.jpg",
-      "/images/projects/f1eb301d-6dca-4df6-aa28-2cca0f0c0347.jpg",
-      "/images/projects/f3d403b5-6bbd-4b2c-a3cd-9a72392af054.jpg"
-    ],
-    "heroImage": "/images/projects/Nueva-principal-SC_.jpg"
-  },
-  {
-    "title": "Proyecto Achs– Cápsulas Acuerdos",
-    "slug": "proyecto-achs-capsulas-acuerdos",
-    "categories": [
-      "Capacitación",
-      "Comunicación Interna",
-      "Producción"
-    ],
-    "video": "https://vimeo.com/292642823",
-    "image": "/images/projects/Imagen-principal.jpg",
-    "description": "Realización de video para iniciativa interna que invita a lograr y generar buenos acuerdos en tu trabajo de equipo del día a día. Inventamos un personaje tipo Youtuber quien compartía contenidos relevantes e invitaba a las personas a ser parte de la campaña.",
-    "gallery": [],
-    "heroImage": "/images/projects/Imagen-principal.jpg"
-  },
-  {
-    "title": "Proyecto Achs– Cápsulas Escuela de Liderazgo",
-    "slug": "proyecto-achs-capsulas-escuela-de-liderazgo",
-    "categories": [
-      "Capacitación",
-      "Comunicación Interna",
-      "Producción"
-    ],
-    "video": "https://vimeo.com/292789518",
-    "image": "/images/projects/Nueva-Principal-Achs-Mix_.jpg",
-    "description": "Realizamos esta serie de didácticos videos enmarcados en la Escuela de Liderazgo de La Achs y en específico para el área de Desarrollo Organizacional. Un proyecto donde exploramos distintas formas para entregar los contenidos. En este video un breve resumen.",
-    "gallery": [
-      "/images/projects/Achs-dibu-uno.jpg",
-      "/images/projects/Achs-dibu-dos.jpg",
-      "/images/projects/Achs-dibu-tres.jpg",
-      "/images/projects/Achs-dibu-cuatro-encabezado-interior.jpg"
-    ],
-    "heroImage": "/images/projects/Nueva-Principal-Achs-Mix_.jpg"
-  },
-  {
     "title": "Adelanto de Proyecto – Insert para Cápsulas",
     "slug": "adelanto-de-proyecto-insert-para-capsulas",
     "categories": [
@@ -444,33 +404,6 @@
     "description": "Estamos trabajando un proyecto que nos tiene muy motivados y que es secreto por ahora. Les podemos adelantar que son una serie de insert que serán muy útiles y de complemento para unas cápsulas que hemos estado trabajando, donde exploramos diversas y entretenidas técnicas, he acá un resumen de algunas.",
     "gallery": [],
     "heroImage": "/images/projects/Principal-Insert.jpg"
-  },
-  {
-    "title": "Proyecto Humind - Cápsulas Cursos",
-    "slug": "proyecto-humind-capsulas-cursos",
-    "categories": [
-      "Capacitación",
-      "Comunicación Interna",
-      "Producción"
-    ],
-    "video": "https://vimeo.com/292642786",
-    "image": "/images/projects/Empo-cinco-principal.jpg",
-    "description": "Nuestros amigos de Humind nos encargaron el entretenido desafío de darles una conceptualización y mirada creativa a sus cursos. Para eso, ideamos, realizamos y produjimos una serie de cápsulas para 3 tipos de capacitaciones. Los temas tratados son muy relevantes para los tiempos de hoy, porque profundizan sobre la Inteligencia Colectiva, Cómo Generar Mejores Acuerdos y Cómo Empoderar a los Equipos para el trabajo del día a día en las organizaciones. Sin lugar a dudas, un proyecto que disfrutamos mucho hacer.",
-    "gallery": [
-      "/images/projects/Acu-cuatro.jpg",
-      "/images/projects/Acu-seis.jpg",
-      "/images/projects/Acu-siete.jpg",
-      "/images/projects/Acu-uno.jpg",
-      "/images/projects/Empo-catorne.jpg",
-      "/images/projects/Empo-cuatro.jpg",
-      "/images/projects/Empo-diez.jpg",
-      "/images/projects/Empo-dos.jpg",
-      "/images/projects/Empo-nueve.jpg",
-      "/images/projects/Empo-ocho.jpg",
-      "/images/projects/Empo-once.jpg",
-      "/images/projects/Empo-seis.jpg"
-    ],
-    "heroImage": "/images/projects/Empo-cinco-principal.jpg"
   },
   {
     "title": "Recicla tus Jeans - Campaña Levis y Caritas",
@@ -520,65 +453,6 @@
       "/images/projects/Transparencia-CS_Mesa-de-trabajo-1.png"
     ],
     "heroImage": "/images/projects/Portada-valores-1.png"
-  },
-  {
-    "title": "JIJI - Próximamente",
-    "slug": "serie-animada-valorescompania-2",
-    "categories": [
-      "Capacitación",
-      "Comunicación Interna",
-      "Producción"
-    ],
-    "video": "",
-    "image": "/images/projects/Portada.png",
-    "description": "Les queremos contar que estamos trabajando en un nuevo proyecto donde una empresa se atrevió a darle vida a estos personajes para poder canalizar la comunicación de un proyecto determinante en la estrategia y objetivos de la compañía. Generando una narrativa amistosa, cálida y con sentido del humor, creamos estos 2 simpáticos personajes que representan la realidad organizacional de la empresa y con diversas acciones van ejemplificando el mensaje a entregar. No podemos contar más porque estamos en proceso, pero muy pronto novedades.",
-    "gallery": [
-      "/images/projects/JIJI-cinco.png",
-      "/images/projects/JIJI-dos.png",
-      "/images/projects/JIJI-cuatro.png",
-      "/images/projects/JIJI-tres.png",
-      "/images/projects/Jiji-uno.png"
-    ],
-    "heroImage": "/images/projects/Portada.png"
-  },
-  {
-    "title": "Curso Apolo - Mundo Gráfico",
-    "slug": "adelanto-de-proyecto-insert-para-capsulas-2",
-    "categories": [
-      "Capacitación",
-      "Producción"
-    ],
-    "video": "https://youtube.com/watch?v=LmcfJrBX7cQ",
-    "image": "/images/projects/Portada-apolo-tres.png",
-    "description": "Este proyecto lo realizamos para un área de capacitación, donde creamos un mundo gráfico para una serie animada que era una herramienta determinante de formación dentro de una empresa. Las personas interactúan de forma lúdica con los contenidos, en un entorno colorido, dinámico y con sentido educativo.",
-    "gallery": [],
-    "heroImage": "/images/projects/Portada-apolo-tres.png"
-  },
-  {
-    "title": "Hexágono Mágico",
-    "slug": "proyecto-humind-marca-2",
-    "categories": [
-      "Capacitación",
-      "Comunicación Masiva"
-    ],
-    "video": "https://vimeo.com/505742212",
-    "image": "/images/projects/Portada-hexagono.png",
-    "description": "Hicimos este Hexágono para presentar el propósito de una empresa y reflejar sus diversas áreas de negocios. Hubo mucho oficio en la creación y armado, fue una gran experiencia donde todo está hecho a mano con ingenio y reinterpretación. Dejamos un resumen de lo que fue su producción.",
-    "gallery": [],
-    "heroImage": "/images/projects/Portada-hexagono.png"
-  },
-  {
-    "title": "Tip Digital: Innovando en la formación tecnológica.",
-    "slug": "tip-digital-innovando-en-la-formacion-tecnologica",
-    "categories": [
-      "Capacitación",
-      "Comunicación Masiva"
-    ],
-    "video": "https://vimeo.com/898336006",
-    "image": "/images/projects/Captura-de-Pantalla-2023-12-28-a-las-10.32.12.png",
-    "description": "En la era de la transformación digital, enfrentamos el desafío de mantener a los equipos al día con las últimas herramientas de tecnología y software. Para un cliente en pleno proceso de digitalización, creamos 'Tip Digital', una serie de microcápsulas formativas protagonizadas por un carismático personaje experto en tecnología. Estas cápsulas, concisas y llenas de contenido práctico, se convirtieron en un recurso valioso para aprender sobre tecnologías digitales de manera divertida y accesible. Desde conceptos básicos hasta herramientas avanzadas, cada entrega de 'Tip Digital' facilitó el aprendizaje y la aplicación práctica de conocimientos tecnológicos, a la vez que fomentó la viralización del contenido en plataformas móviles. Este enfoque creativo y adaptado a los lenguajes visuales modernos ha demostrado ser una herramienta eficaz en la capacitación tecnológica, ayudando a nuestro cliente a avanzar con confianza en su camino hacia la digitalización.\n\nSi estás buscando maneras innovadoras de formar a tu equipo en tecnología y adaptación digital, contáctanos para descubrir cómo podemos ayudarte.",
-    "gallery": [],
-    "heroImage": "/images/projects/Captura-de-Pantalla-2023-12-28-a-las-10.32.12.png"
   },
   {
     "title": "Alerta AML: Educación innovadora en la lucha contra el fraude financiero.",
@@ -677,5 +551,159 @@
     "description": "Junto a INACAP y la Consultora Flexworking, creamos Hotel SET, una serie educativa para quienes trabajan en el sector de la hospitalidad.\n\nNuestro desafío fue convertir la educación en una experiencia, transformando el contenido técnico en historias reales y personajes que se sienten cercanos. Así, demostramos que aprender y enseñar no tiene por qué ser aburrido, sino una forma de emocionar y conectar con la vocación de servicio.\n\nEl resultado es una herramienta de formación única, una serie educativa y un homenaje a la pasión por servir.\n\nConoce el proyecto completo en hotelset.cl",
     "gallery": [],
     "heroImage": "/images/projects/Imagen-caso-hotel-SET.png"
+  },
+  {
+    "title": "Proyecto Achs– Cápsulas Escuela de Liderazgo",
+    "slug": "proyecto-achs-capsulas-escuela-de-liderazgo",
+    "categories": [
+      "Capacitación",
+      "Comunicación Interna",
+      "Producción"
+    ],
+    "video": "https://vimeo.com/292789518",
+    "image": "/images/projects/Nueva-Principal-Achs-Mix_.jpg",
+    "description": "Realizamos esta serie de didácticos videos enmarcados en la Escuela de Liderazgo de La Achs y en específico para el área de Desarrollo Organizacional. Un proyecto donde exploramos distintas formas para entregar los contenidos. En este video un breve resumen.",
+    "gallery": [
+      "/images/projects/Achs-dibu-uno.jpg",
+      "/images/projects/Achs-dibu-dos.jpg",
+      "/images/projects/Achs-dibu-tres.jpg",
+      "/images/projects/Achs-dibu-cuatro-encabezado-interior.jpg"
+    ],
+    "heroImage": "/images/projects/Nueva-Principal-Achs-Mix_.jpg"
+  },
+  {
+    "title": "Proyecto Achs– Cápsulas Acuerdos",
+    "slug": "proyecto-achs-capsulas-acuerdos",
+    "categories": [
+      "Capacitación",
+      "Comunicación Interna",
+      "Producción"
+    ],
+    "video": "https://vimeo.com/292642823",
+    "image": "/images/projects/Imagen-principal.jpg",
+    "description": "Realización de video para iniciativa interna que invita a lograr y generar buenos acuerdos en tu trabajo de equipo del día a día. Inventamos un personaje tipo Youtuber quien compartía contenidos relevantes e invitaba a las personas a ser parte de la campaña.",
+    "gallery": [],
+    "heroImage": "/images/projects/Imagen-principal.jpg"
+  },
+  {
+    "title": "Eventos Levi`s - Festival Season #LiveInLevis",
+    "slug": "eventos-levis-festival-season-liveinlevis",
+    "categories": [
+      "Comunicación Masiva",
+      "Producción"
+    ],
+    "video": "https://vimeo.com/211724692",
+    "image": "/images/projects/Lev-26.png",
+    "description": "En dos jornadas intensas llenas de música, moda, diseño y ambiente festivalero creamos el Festival Season versión Chile para Levi`s. Donde buscamos entregar una experiencia que ayudara a los fans de la marca a encontrar su look ideal para el festival que venía y enfatizar cómo Levi`s a lo largo de la historia a vestido estos grandes eventos.\n\nEn el primer día pudimos vivir una experiencia donde habían diversas actividades que potenciaban la conceptualización de la idea: había estación de customización de ropa donde la gente pudo participar en un ambiente de taller y mucha creatividad creando su propio look.  También había espacio para Tattoo al instante y la sensación de la noche una muy cool barbería.\n\nEn paralelo a todo esto, dos artistas creando una obra en vivo, donde de fondo sonaba la música de Sin Orbita,  Fernando Milagros y DJ Caso. Pero todo terminó al segundo día previo al festival con un brunch en la Galería Cima en plena Plaza Italia y con una vista impresionante del centro de la ciudad. Una bella forma de cerrar esta increíble experiencia.",
+    "gallery": [
+      "/images/projects/Lev-18.png",
+      "/images/projects/Lev-19.png",
+      "/images/projects/LEv-20.png",
+      "/images/projects/Lev-21.png",
+      "/images/projects/Lev-22.png",
+      "/images/projects/Lev-23.png",
+      "/images/projects/Lev-24.png",
+      "/images/projects/Lev-25.png",
+      "/images/projects/Lev-27.png",
+      "/images/projects/Lev-28.png",
+      "/images/projects/Lev-29.png",
+      "/images/projects/Lev-30.png"
+    ],
+    "heroImage": "/images/projects/Lev-26.png"
+  },
+  {
+    "title": "Tip Digital: Innovando en la formación tecnológica.",
+    "slug": "tip-digital-innovando-en-la-formacion-tecnologica",
+    "categories": [
+      "Capacitación",
+      "Comunicación Masiva"
+    ],
+    "video": "https://vimeo.com/898336006",
+    "image": "/images/projects/Captura-de-Pantalla-2023-12-28-a-las-10.32.12.png",
+    "description": "En la era de la transformación digital, enfrentamos el desafío de mantener a los equipos al día con las últimas herramientas de tecnología y software. Para un cliente en pleno proceso de digitalización, creamos 'Tip Digital', una serie de microcápsulas formativas protagonizadas por un carismático personaje experto en tecnología. Estas cápsulas, concisas y llenas de contenido práctico, se convirtieron en un recurso valioso para aprender sobre tecnologías digitales de manera divertida y accesible. Desde conceptos básicos hasta herramientas avanzadas, cada entrega de 'Tip Digital' facilitó el aprendizaje y la aplicación práctica de conocimientos tecnológicos, a la vez que fomentó la viralización del contenido en plataformas móviles. Este enfoque creativo y adaptado a los lenguajes visuales modernos ha demostrado ser una herramienta eficaz en la capacitación tecnológica, ayudando a nuestro cliente a avanzar con confianza en su camino hacia la digitalización.\n\nSi estás buscando maneras innovadoras de formar a tu equipo en tecnología y adaptación digital, contáctanos para descubrir cómo podemos ayudarte.",
+    "gallery": [],
+    "heroImage": "/images/projects/Captura-de-Pantalla-2023-12-28-a-las-10.32.12.png"
+  },
+  {
+    "title": "Proyecto Humind – Cápsulas Servicio al Cliente",
+    "slug": "proyecto-humind-capsulas-servicio-al-cliente",
+    "categories": [
+      "Capacitación",
+      "Comunicación Interna",
+      "Producción"
+    ],
+    "video": "https://vimeo.com/292642743",
+    "image": "/images/projects/Nueva-principal-SC_.jpg",
+    "description": "Este es otro proyecto con nuestros amigos de Humind, esta vez nos invitaron a realizar con nuestra mirada creativa, cápsulas de video para su curso de capacitación sobre el Servicio al Cliente. Donde el experto en el tema Fernando Ansúrez explica de manera lúdica y con ayuda de nuestros actores, los conceptos básicos para ser fuerte en el Servicio al Cliente.",
+    "gallery": [
+      "/images/projects/02bbd383-94dc-4b4d-b0f6-939c80a4e500.jpg",
+      "/images/projects/5cd293d5-7e17-4ef5-9bad-4afd7b22289f.jpg",
+      "/images/projects/6c80278c-bb80-4aaa-9710-76501650fe83.jpg",
+      "/images/projects/7b747990-09bb-4778-beeb-e18cd8c47713.jpg",
+      "/images/projects/19a4fa0c-f0ce-4c82-80a0-8882504c8182.jpg",
+      "/images/projects/5574aa85-6525-4827-91c9-a71f40a2406c.jpg",
+      "/images/projects/93399da8-63d2-4b45-b16d-74367674ba5d.jpg",
+      "/images/projects/a0789ee1-ac76-4ec9-b063-b883aa0e1c62.jpg",
+      "/images/projects/bfb03a7a-6b08-454d-9ca9-a01b26696ed7.jpg",
+      "/images/projects/e4c8f9a8-83d2-44c0-9a7e-23337dfbd0bf.jpg",
+      "/images/projects/f1eb301d-6dca-4df6-aa28-2cca0f0c0347.jpg",
+      "/images/projects/f3d403b5-6bbd-4b2c-a3cd-9a72392af054.jpg"
+    ],
+    "heroImage": "/images/projects/Nueva-principal-SC_.jpg"
+  },
+  {
+    "title": "Proyecto Humind - Cápsulas Cursos",
+    "slug": "proyecto-humind-capsulas-cursos",
+    "categories": [
+      "Capacitación",
+      "Comunicación Interna",
+      "Producción"
+    ],
+    "video": "https://vimeo.com/292642786",
+    "image": "/images/projects/Empo-cinco-principal.jpg",
+    "description": "Nuestros amigos de Humind nos encargaron el entretenido desafío de darles una conceptualización y mirada creativa a sus cursos. Para eso, ideamos, realizamos y produjimos una serie de cápsulas para 3 tipos de capacitaciones. Los temas tratados son muy relevantes para los tiempos de hoy, porque profundizan sobre la Inteligencia Colectiva, Cómo Generar Mejores Acuerdos y Cómo Empoderar a los Equipos para el trabajo del día a día en las organizaciones. Sin lugar a dudas, un proyecto que disfrutamos mucho hacer.",
+    "gallery": [
+      "/images/projects/Acu-cuatro.jpg",
+      "/images/projects/Acu-seis.jpg",
+      "/images/projects/Acu-siete.jpg",
+      "/images/projects/Acu-uno.jpg",
+      "/images/projects/Empo-catorne.jpg",
+      "/images/projects/Empo-cuatro.jpg",
+      "/images/projects/Empo-diez.jpg",
+      "/images/projects/Empo-dos.jpg",
+      "/images/projects/Empo-nueve.jpg",
+      "/images/projects/Empo-ocho.jpg",
+      "/images/projects/Empo-once.jpg",
+      "/images/projects/Empo-seis.jpg"
+    ],
+    "heroImage": "/images/projects/Empo-cinco-principal.jpg"
+  },
+  {
+    "title": "Chile País Solar: una serie animada para niñas y niños.",
+    "slug": "chile-pais-solar",
+    "categories": [
+      "Comunicación Masiva",
+      "Producción"
+    ],
+    "video": "https://youtu.be/HQQQUnPNH0Y",
+    "image": "/images/projects/chile-pais-solar.jpg",
+    "description": "Crear contenido infantil no es simplificar ideas. Es todo lo contrario.\n\nPara esta serie realizada junto a SERC Chile, imaginamos un mundo cercano, amable y visualmente cuidado, donde aprender también puede ser jugar, preguntar y descubrir.\n\nFueron tres capítulos, pensados desde la narrativa, la animación y el ritmo, con un solo objetivo: conectar con niñas y niños desde el respeto, la emoción y la creatividad bien hecha.\n\nEsto es parte de lo que hacemos en ELEFAN: contenidos que sirven, historias que quedan.",
+    "gallery": [],
+    "heroImage": "/images/projects/chile-pais-solar.jpg"
+  },
+  {
+    "title": "Copec - Nuestros primeros pasos: un regalo para el viaje más importante.",
+    "slug": "copec-nuestros-primeros-pasos",
+    "categories": [
+      "Comunicación Interna",
+      "Producción"
+    ],
+    "video": "",
+    "videoFile": "/videos/copec-primeros-pasos.mp4",
+    "videoPoster": "/videos/copec-primeros-pasos-poster.jpg",
+    "image": "/images/projects/copec-nuestros-primeros-pasos.jpg",
+    "description": "Un regalo para el viaje más importante.\n\nDiseñamos “Nuestros primeros pasos” para Copec, una guía que transforma la información técnica en un diario de vida. Quisimos humanizar el vínculo entre la empresa y su equipo, acompañando a las familias en uno de los momentos más grandes de su historia.\n\nLa guía se construye sobre tres ejes:\n\nContenido práctico: nutrición, ejercicios y beneficios legales, explicados de forma simple y cercana.\n\nConexión emocional: espacios para fotos, hitos del desarrollo y fomento del apego, para que cada página se convierta en un recuerdo.\n\nCrianza compartida: dinámicas de corresponsabilidad parental, que invitan a vivir la crianza en equipo.\n\nUn proyecto pensado para cuidar a quienes cuidan, desde el primer latido.",
+    "gallery": [],
+    "heroImage": "/images/projects/copec-nuestros-primeros-pasos.jpg"
   }
 ]

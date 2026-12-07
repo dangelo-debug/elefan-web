@@ -1,8 +1,10 @@
 ---
+// Tipos de slide: "image" (imagen fija) o "video" (video de YouTube de fondo, sin sonido).
+// Para cambiar el orden, basta con mover los bloques dentro de este arreglo.
 const slides = [
   {
-    image: "/images/slide_elefan_comunicaciones-internas.jpg",
-    imageMobile: "/images/slide1-mobile.jpg",
+    type: "video",
+    youtubeId: "QvPpzWb7-eM",
     align: "left",
     lines: [
       { text: "Ideas audaces", color: "#ffffff", size: "3.5rem", mobilSize: "2rem" },
@@ -11,16 +13,7 @@ const slides = [
     ]
   },
   {
-    image: "/images/slide2_elefan_ideas-que-cambian.jpg",
-    imageMobile: "/images/slide2-mobile.jpg",
-    align: "left",
-    lines: [
-      { text: "Elevamos marcas,", color: "#1a1a1a", size: "2.2rem", mobilSize: "1.4rem" },
-      { text: "transformamos negocios", color: "#1a1a1a", size: "2.2rem", mobilSize: "1.4rem" },
-      { text: "y conectamos con el futuro.", color: "#ffffff", size: "2.2rem", mobilSize: "1.4rem" }
-    ]
-  },
-  {
+    type: "image",
     image: "/images/slider-3.jpg",
     imageMobile: "/images/slide3-mobile.jpg",
     align: "left",
@@ -30,6 +23,7 @@ const slides = [
     ]
   },
   {
+    type: "image",
     image: "/images/Slider-Hotel-SET.jpg",
     imageMobile: "/images/slide4-mobile.jpg",
     align: "center",
@@ -37,18 +31,53 @@ const slides = [
       { text: "Historias que conectan", color: "#ffffff", size: "3.5rem", mobilSize: "2rem" },
       { text: "Aprendizaje diferente.", color: "#f5c518", size: "4rem", mobilSize: "2.4rem" }
     ]
+  },
+  {
+    type: "video",
+    youtubeId: "RBjesVb6Ayk",
+    align: "left",
+    lines: [
+      { text: "Siempre hay que", color: "#ffffff", size: "3.5rem", mobilSize: "2rem" },
+      { text: "contar historias", color: "#f5c518", size: "4rem", mobilSize: "2.4rem" }
+    ]
+  },
+  {
+    type: "image",
+    image: "/images/slide2_elefan_ideas-que-cambian.jpg",
+    imageMobile: "/images/slide2-mobile.jpg",
+    align: "left",
+    lines: [
+      { text: "Elevamos marcas,", color: "#1a1a1a", size: "2.2rem", mobilSize: "1.4rem" },
+      { text: "transformamos negocios", color: "#1a1a1a", size: "2.2rem", mobilSize: "1.4rem" },
+      { text: "y conectamos con el futuro.", color: "#ffffff", size: "2.2rem", mobilSize: "1.4rem" }
+    ]
   }
 ];
+const total = slides.length;
 ---
 
-<section style="position:relative; width:100%; height:100vh; overflow:hidden">
-  <div id="slider" style="display:flex; height:100%; width:400%; transition:transform 0.7s ease">
+<section id="hero" style="position:relative; width:100%; height:100vh; overflow:hidden">
+  <div id="slider" style={"display:flex; height:100%; width:" + (total * 100) + "%; transition:transform 0.7s ease"}>
     {slides.map((slide) => (
-      <div class="slide-item" style="position:relative; height:100%; width:25%; flex-shrink:0">
-        <picture>
-          <source media="(max-width: 768px)" srcset={slide.imageMobile} />
-          <img src={slide.image} alt="" style="width:100%; height:100%; object-fit:cover" />
-        </picture>
+      <div
+        class="slide-item"
+        data-youtube={slide.type === "video" ? slide.youtubeId : undefined}
+        style={"position:relative; height:100%; width:" + (100 / total) + "%; flex-shrink:0"}
+      >
+        {slide.type === "video" ? (
+          <div
+            class="video-wrap"
+            style={"background-image:url(https://i.ytimg.com/vi/" + slide.youtubeId + "/maxresdefault.jpg), url(https://i.ytimg.com/vi/" + slide.youtubeId + "/hqdefault.jpg)"}
+          >
+            <div class="yt-holder"></div>
+            <div class="video-shade"></div>
+          </div>
+        ) : (
+          <picture>
+            <source media="(max-width: 768px)" srcset={slide.imageMobile} />
+            <img src={slide.image} alt="" style="width:100%; height:100%; object-fit:cover" />
+          </picture>
+        )}
         <div
           class="slide-text"
           style={"position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; padding:0 80px; text-align:" + slide.align}
@@ -71,8 +100,8 @@ const slides = [
       </div>
     ))}
   </div>
-  <button id="prev" class="slider-btn slider-btn--prev">&#8249;</button>
-  <button id="next" class="slider-btn slider-btn--next">&#8250;</button>
+  <button id="prev" class="slider-btn slider-btn--prev" aria-label="Anterior">&#8249;</button>
+  <button id="next" class="slider-btn slider-btn--next" aria-label="Siguiente">&#8250;</button>
 </section>
 
 <style>
@@ -86,10 +115,39 @@ const slides = [
     text-shadow: 0 2px 12px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.4);
   }
 
+  /* Video de fondo: cubre todo el slide (como object-fit: cover) */
+  .video-wrap {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background-color: #111;
+    background-size: cover;
+    background-position: center;
+  }
+  .video-wrap :global(iframe) {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100vw;
+    height: 56.25vw;
+    min-width: 177.78vh;
+    min-height: 100vh;
+    transform: translate(-50%, -50%);
+    border: 0;
+    pointer-events: none;
+  }
+  .video-shade {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.28);
+    pointer-events: none;
+  }
+
   .slider-btn {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
+    z-index: 5;
     color: white;
     font-size: 3rem;
     opacity: 0.7;
@@ -124,18 +182,115 @@ const slides = [
 </style>
 
 <script>
-  let current = 0;
-  const total = 4;
+  const w = window as any;
+  const hero = document.getElementById('hero') as HTMLElement;
   const slider = document.getElementById('slider') as HTMLElement;
-  const slides = document.querySelectorAll('.slide-item');
-  function goTo(n: number) {
-    slides[current].classList.remove('slide-active');
-    current = ((n % total) + total) % total;
-    slider.style.transform = "translateX(-" + (current * 25) + "%)";
-    setTimeout(() => slides[current].classList.add('slide-active'), 50);
+  const items = Array.from(document.querySelectorAll('.slide-item')) as HTMLElement[];
+  const total = items.length;
+  const players: Record<number, any> = {};
+  let current = 0;
+  let timer: number | undefined;
+  let startCheck: number | undefined;
+
+  // Cuánto se queda cada slide: las imágenes 6 s; los videos hasta que terminan
+  // (con un tope de seguridad por si el video no carga).
+  function schedule() {
+    window.clearTimeout(timer);
+    const isVideo = !!items[current].dataset.youtube;
+    timer = window.setTimeout(() => goTo(current + 1), isVideo ? 90000 : 6000);
   }
-  slides[0].classList.add('slide-active');
+
+  function playVideo(i: number) {
+    const p = players[i];
+    window.clearTimeout(startCheck);
+    if (!items[i].dataset.youtube) return;
+    if (p && typeof p.playVideo === 'function') {
+      p.seekTo(0, true);
+      p.playVideo();
+    }
+    // Si a los 10 s el video no arrancó (bloqueado o sin conexión), pasa al siguiente slide.
+    startCheck = window.setTimeout(() => {
+      const p2 = players[i];
+      const state = p2 && typeof p2.getPlayerState === 'function' ? p2.getPlayerState() : -1;
+      if (current === i && state !== 1 && state !== 3) goTo(current + 1);
+    }, 10000);
+  }
+
+  function stopVideo(i: number) {
+    const p = players[i];
+    if (p && typeof p.pauseVideo === 'function') p.pauseVideo();
+  }
+
+  function goTo(n: number) {
+    const previous = current;
+    items[previous].classList.remove('slide-active');
+    stopVideo(previous);
+    current = ((n % total) + total) % total;
+    slider.style.transform = "translateX(-" + (current * (100 / total)) + "%)";
+    setTimeout(() => items[current].classList.add('slide-active'), 50);
+    playVideo(current);
+    schedule();
+  }
+
+  function initPlayers() {
+    items.forEach((item, i) => {
+      const id = item.dataset.youtube;
+      if (!id) return;
+      const holder = item.querySelector('.yt-holder') as HTMLElement;
+      players[i] = new w.YT.Player(holder, {
+        host: 'https://www.youtube-nocookie.com',
+        videoId: id,
+        playerVars: {
+          autoplay: 0, mute: 1, controls: 0, rel: 0, modestbranding: 1,
+          playsinline: 1, disablekb: 1, fs: 0, iv_load_policy: 3,
+          origin: window.location.origin
+        },
+        events: {
+          onReady: (e: any) => {
+            e.target.mute();
+            if (current === i) playVideo(i);
+          },
+          onStateChange: (e: any) => {
+            // 0 = terminó: avanza al siguiente slide
+            if (e.data === 0 && current === i) goTo(current + 1);
+          },
+          onError: () => {
+            if (current === i) {
+              window.clearTimeout(timer);
+              timer = window.setTimeout(() => goTo(current + 1), 2000);
+            }
+          }
+        }
+      });
+    });
+  }
+
+  if (items.some((el) => el.dataset.youtube)) {
+    if (w.YT && w.YT.Player) {
+      initPlayers();
+    } else {
+      w.onYouTubeIframeAPIReady = initPlayers;
+      const tag = document.createElement('script');
+      tag.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(tag);
+    }
+  }
+
+  items[0].classList.add('slide-active');
   document.getElementById('prev')?.addEventListener('click', () => goTo(current - 1));
   document.getElementById('next')?.addEventListener('click', () => goTo(current + 1));
-  setInterval(() => goTo(current + 1), 6000);
+  schedule();
+
+  // Deslizar con el dedo en el celular
+  let startX = 0;
+  let startY = 0;
+  hero.addEventListener('touchstart', (e: TouchEvent) => {
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+  }, { passive: true });
+  hero.addEventListener('touchend', (e: TouchEvent) => {
+    const dx = e.changedTouches[0].clientX - startX;
+    const dy = e.changedTouches[0].clientY - startY;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) goTo(current + (dx < 0 ? 1 : -1));
+  }, { passive: true });
 </script>
