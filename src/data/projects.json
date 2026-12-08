@@ -697,6 +697,20 @@
     "heroImage": "/images/projects/Captura-de-Pantalla-2023-12-28-a-las-10.32.12.png"
   },
   {
+    "title": "Fundación Transelec: personajes que cobran vida en su lanzamiento.",
+    "slug": "fundacion-transelec-personajes-animados",
+    "categories": [
+      "Comunicación Masiva",
+      "Marca y Contenido",
+      "Producción"
+    ],
+    "video": "https://youtu.be/QM1l1wfNemE",
+    "image": "/images/projects/fundacion-transelec.jpg",
+    "description": "Para el lanzamiento de la Fundación Transelec, creamos una animación que da vida a los personajes que representan a la marca.\n\nCada personaje tiene su propia forma, color y personalidad, y juntos forman un grupo cercano y simpático.\n\nEs un trabajo de animación que refleja el sello de ELEFAN a la hora de comunicar: ideas claras, personajes con carácter y cuidado en cada detalle.",
+    "gallery": [],
+    "heroImage": "/images/projects/fundacion-transelec.jpg"
+  },
+  {
     "title": "Hotel SET: El servicio lo es todo.",
     "slug": "hotel-set-el-servicio-lo-es-todo",
     "categories": [
