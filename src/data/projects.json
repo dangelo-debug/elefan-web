@@ -111,6 +111,19 @@
     "heroImage": "/images/projects/Portada-caso.png"
   },
   {
+    "title": "Adelanto de Proyecto – Insert para Cápsulas",
+    "slug": "adelanto-de-proyecto-insert-para-capsulas",
+    "categories": [
+      "Capacitación",
+      "Producción"
+    ],
+    "video": "https://vimeo.com/292809467",
+    "image": "/images/projects/Principal-Insert.jpg",
+    "description": "Estamos trabajando un proyecto que nos tiene muy motivados y que es secreto por ahora. Les podemos adelantar que son una serie de insert que serán muy útiles y de complemento para unas cápsulas que hemos estado trabajando, donde exploramos diversas y entretenidas técnicas, he acá un resumen de algunas.",
+    "gallery": [],
+    "heroImage": "/images/projects/Principal-Insert.jpg"
+  },
+  {
     "title": "Alerta AML: Educación innovadora en la lucha contra el fraude financiero.",
     "slug": "alerta-aml-educacion-innovadora-en-la-lucha-contra-el-fraude-financiero",
     "categories": [
@@ -225,19 +238,6 @@
     "heroImage": "/images/projects/Nueva-principal-SC_.jpg"
   },
   {
-    "title": "Adelanto de Proyecto – Insert para Cápsulas",
-    "slug": "adelanto-de-proyecto-insert-para-capsulas",
-    "categories": [
-      "Capacitación",
-      "Producción"
-    ],
-    "video": "https://vimeo.com/292809467",
-    "image": "/images/projects/Principal-Insert.jpg",
-    "description": "Estamos trabajando un proyecto que nos tiene muy motivados y que es secreto por ahora. Les podemos adelantar que son una serie de insert que serán muy útiles y de complemento para unas cápsulas que hemos estado trabajando, donde exploramos diversas y entretenidas técnicas, he acá un resumen de algunas.",
-    "gallery": [],
-    "heroImage": "/images/projects/Principal-Insert.jpg"
-  },
-  {
     "title": "The Modern Frontier, Levi’s chile – Museo Ferroviario",
     "slug": "the-modern-frontier-levis-chile-museo-ferroviario",
     "categories": [
@@ -289,6 +289,33 @@
       "https://vimeo.com/300852305",
       "https://vimeo.com/300852028"
     ]
+  },
+  {
+    "title": "501 DAY - Levis",
+    "slug": "501-day-levis",
+    "categories": [
+      "Capacitación",
+      "Comunicación Interna",
+      "Comunicación Masiva"
+    ],
+    "video": "https://vimeo.com/240027581",
+    "image": "/images/projects/levis-2.jpg",
+    "description": "Junto a Levis, nos tomamos un espacio del Centro Comercial Parque Arauco donde acompañados del talento de Ignacia Jullian celebramos el aniversario del jeans más antiguo del mundo, o más bien dicho, el primero, el 501 de Levis, hito que se celebró en paralelo en todo el mundo. Acá en Chile montamos talleres donde la gente, previa mecánica de inscripción, podía customizar su ropa o cualquier supercie de Jeans, ya sea con bordado, stencil, tachas, etc. En un entorno lleno de colores donde muchos volvimos a las manualidades, transformándose para todos quienes participaron en una grata experiencia.",
+    "gallery": [
+      "/images/projects/levis-pa-25.jpg",
+      "/images/projects/levis-pa-24.jpg",
+      "/images/projects/levis-pa-23.jpg",
+      "/images/projects/levis-pa-22.jpg",
+      "/images/projects/levis-pa-21.jpg",
+      "/images/projects/levis-pa-20.jpg",
+      "/images/projects/levis-pa-19.jpg",
+      "/images/projects/levis-pa-18.jpg",
+      "/images/projects/levis-pa-17.jpg",
+      "/images/projects/levis-pa-16.jpg",
+      "/images/projects/levis-pa-15.jpg",
+      "/images/projects/levis-pa-14.jpg"
+    ],
+    "heroImage": "/images/projects/levis-2.jpg"
   },
   {
     "title": "Proyecto Achs– Cápsulas Acuerdos",
@@ -372,33 +399,6 @@
       "/images/projects/L1.jpg"
     ],
     "heroImage": "/images/projects/Portada-4B-1.png"
-  },
-  {
-    "title": "501 DAY - Levis",
-    "slug": "501-day-levis",
-    "categories": [
-      "Capacitación",
-      "Comunicación Interna",
-      "Comunicación Masiva"
-    ],
-    "video": "https://vimeo.com/240027581",
-    "image": "/images/projects/levis-2.jpg",
-    "description": "Junto a Levis, nos tomamos un espacio del Centro Comercial Parque Arauco donde acompañados del talento de Ignacia Jullian celebramos el aniversario del jeans más antiguo del mundo, o más bien dicho, el primero, el 501 de Levis, hito que se celebró en paralelo en todo el mundo. Acá en Chile montamos talleres donde la gente, previa mecánica de inscripción, podía customizar su ropa o cualquier supercie de Jeans, ya sea con bordado, stencil, tachas, etc. En un entorno lleno de colores donde muchos volvimos a las manualidades, transformándose para todos quienes participaron en una grata experiencia.",
-    "gallery": [
-      "/images/projects/levis-pa-25.jpg",
-      "/images/projects/levis-pa-24.jpg",
-      "/images/projects/levis-pa-23.jpg",
-      "/images/projects/levis-pa-22.jpg",
-      "/images/projects/levis-pa-21.jpg",
-      "/images/projects/levis-pa-20.jpg",
-      "/images/projects/levis-pa-19.jpg",
-      "/images/projects/levis-pa-18.jpg",
-      "/images/projects/levis-pa-17.jpg",
-      "/images/projects/levis-pa-16.jpg",
-      "/images/projects/levis-pa-15.jpg",
-      "/images/projects/levis-pa-14.jpg"
-    ],
-    "heroImage": "/images/projects/levis-2.jpg"
   },
   {
     "title": "Inauguración Johnny Rockets Mall Plaza Vespucio",
